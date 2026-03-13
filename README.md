@@ -1,5 +1,7 @@
 # Tars Staking
 
+Staking protocol which allows users to stake tokens and earn rewards and vote for DAO proposals.
+
 ### Requirements
 
 - Node.js >= v20
