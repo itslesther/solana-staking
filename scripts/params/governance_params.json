@@ -1,0 +1,13 @@
+{
+    "programAddress": "Egwvr1tsdPyV2rsNLM1ZTrwMeKS8bpM67jXTxd8QsGGr",
+    "governanceAuthority": "Egwvr1tsdPyV2rsNLM1ZTrwMeKS8bpM67jXTxd8QsGGr",
+    "transactionsHoldUpTime": 1000,
+    "votingBaseTime": 1000,
+    "votingCoolOffTime": 1000,
+    "minCommunityWeightToCreateProposal": 1000,
+    "requiredSignatoriesCount": 1,
+    "minVoteThreshold": 50,
+    "minProposalVoters": 3,
+    "signatory": "EWzD5AedueRj15GZjPniD7xGgNxweortr7oUGwwxziX4",
+    "communityProposalCreationEnabled": true
+}

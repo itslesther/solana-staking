@@ -1,0 +1,48 @@
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+tars_staking = "9sq8ALKwpy5P31Zg4wnSwRKJPLPuVAmzcAdorQT3WSHx"
+
+[programs.localnet]
+tars_staking = "9sq8ALKwpy5P31Zg4wnSwRKJPLPuVAmzcAdorQT3WSHx"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+# Staking
+all-bankrun = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**.bankrun.test.ts"
+test-admin-ops = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/adminOps.test.ts"
+test-claim = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/claim.bankrun.test.ts"
+test-global-config = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/globalConfig.test.ts"
+test-integration = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/integration.bankrun.test.ts"
+test-stake = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/stake.bankrun.test.ts"
+test-unstake = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/unstake.bankrun.test.ts"
+test-closing = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/closing.bankrun.test.ts"
+
+
+# Governance
+test-governance-admin = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/governanceAdmin.bankrun.test.ts"
+test-governance-proposals = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/governanceProposals.bankrun.test.ts"
+test-governance-proposal-transactions = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/governanceProposalTransactions.bankrun.test.ts"
+test-governance-voting = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/governanceVoting.bankrun.test.ts"
+all-governance = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/governance**.bankrun.test.ts"
+
+[test]
+startup_wait = 5000
+shutdown_wait = 2000
+upgradeable = false
+
+[test.validator]
+bind_address = "0.0.0.0"
+ledger = ".anchor/test-ledger"
+rpc_port = 8899
+slots_per_epoch = "32"

@@ -1,0 +1,21 @@
+{
+    "name": "Tars AI Dev Container",
+    "build": {
+      "dockerfile": "Dockerfile",
+      "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+          "settings": {
+            "terminal.integrated.shell.linux": "/bin/bash"
+          }
+        },
+        "extensions": [
+            "rust-lang.rust",
+            "vadimcn.vscode-lldb"
+        ]
+      },
+    "postCreateCommand": "anchor --version",
+    "remoteUser": "vscode"
+  }
+  

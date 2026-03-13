@@ -1,0 +1,33 @@
+[
+    {
+        "name": "GLOBAL_CONFIG_ADDRESS",
+        "address": "8XAtwcDf3SWQeKUCvxZzBxZoQVz1okcFfuMLJhStbXiV",
+        "bump": 253
+    },
+    {
+        "name": "TARS_TOKEN",
+        "address": "4zqKH4GnY4ns9YX3DgrEsJoBLz5WT31BjBFrsbmCEVQA"
+    },
+    {
+        "name": "STAKING_POOL_ADDRESS",
+        "address": "6w6Q9sLzGUUvFhESxf2u8mg58wxvo76ZEuu4rjGwixDf",
+        "bump": 255
+    },
+    {
+        "name": "STAKING_POOL_VAULT",
+        "address": "38LHMQm5BwHSwPrFPWS8NGfvuCZtxjB24upCy9wJgngM"
+    },
+    {
+        "name": "LEGACY_TARS_MIGRATOR_PDA",
+        "address": "86nHLn1LsqR1QdzvktoTiXQkVhpVhxrBQ8o4i8j5JWZ1"
+    },
+    {
+        "name": "GOVERNANCE_CONFIG_ADDRESS",
+        "address": "7zP64BrnBZ7UpnAdA66GjoZUqBXCVw1paXk4otaqj3hv",
+        "bump": 249
+    },
+    {
+        "name": "LEGACY_TARS_PROGRAM",
+        "address": "EDLE5Tnw2x4po1ZGRBYPYVnjKAJAJCJzKFi8RiRuN4xs"
+    }
+]

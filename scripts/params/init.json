@@ -1,0 +1,11 @@
+{
+    "programAddress": "9sq8ALKwpy5P31Zg4wnSwRKJPLPuVAmzcAdorQT3WSHx",
+    "poolTokenAddress": "A9SyC9hNbdYuZ3ugVsKVudUgZKTDh5D11ZbyDGbhkwGG",
+    "tokenDecimals": 9,
+    "minStakeAmount": "250",
+    "oneMonthApy": "15",
+    "sixMonthsApy": "20",
+    "oneYearApy": "30",
+    "baseApy": "10",
+    "penaltyRate": "10"
+}
